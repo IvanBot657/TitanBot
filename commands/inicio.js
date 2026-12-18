@@ -78,6 +78,10 @@ async function inicio(sock, chat, comando, args, id, esGrupo, esAdmin) {
 .cargar — Acumula energía.
 .riesgo — Realiza una acción de riesgo del juego.
 
+🎄❄️══════〔 🏴‍☠️ ONE PIECE 〕══════❄️🎄 .onepiece — Obtén un personaje aleatorio de One Piece. .onepie — Obtén otro personaje aleatorio. .onepiedex — Consulta tu colección de personajes. .onepieinfo — Consulta información de un personaje. .onepiebuscar — Busca personajes de One Piece. .onepietop — Ranking de coleccionistas de One Piece.
+
+🎄❄️══════〔 ⚡ POKÉMON 〕══════❄️🎄 .pokemon — Captura un Pokémon aleatorio. .mispokemon — Consulta tu colección de Pokémon. .pokemoninfo — Consulta información de un Pokémon. .pokebuscar — Busca Pokémon por nombre o número. .toppokemon — Ranking de entrenadores Pokémon.
+
 🎄❄️══════〔 💰 ECONOMÍA 〕══════❄️🎄
 .saldo — Consulta tus monedas disponibles.
 .daily — Reclama la recompensa diaria.
@@ -88,10 +92,6 @@ async function inicio(sock, chat, comando, args, id, esGrupo, esAdmin) {
 .mercado — Explora los artículos disponibles.
 .comprar — Compra un artículo.
 .transferir — Envía monedas a otro usuario.
-
-🏴‍☠️ ONE PIECE .onepiece — Obtén un personaje aleatorio de One Piece. .onepie — Obtén otro personaje aleatorio. .onepiedex — Consulta tu colección de personajes. .onepieinfo — Consulta información de un personaje. .onepiebuscar — Busca personajes de One Piece. .onepietop — Ranking de coleccionistas de One Piece.
-
-⚡ POKÉMON .pokemon — Captura un Pokémon aleatorio. .mispokemon — Consulta tu colección de Pokémon. .pokemoninfo — Consulta información de un Pokémon. .pokebuscar — Busca Pokémon por nombre o número. .toppokemon — Ranking de entrenadores Pokémon.
 
 🎄❄️══════〔 🐾 MASCOTAS 〕══════❄️🎄
 .mascota — Consulta tu mascota actual.
