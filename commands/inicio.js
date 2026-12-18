@@ -177,18 +177,21 @@ async function inicio(sock, chat, comando, args, id, esGrupo, esAdmin) {
 .reto — Recibe un reto recreativo.
 .8ball — Consulta la bola mágica.
 
-🎄❄️══════〔 🎌 ANIME 〕══════❄️🎄
-.reclamar — Reclama un personaje disponible.
-.mispersonajes — Consulta tu colección.
-.personajes — Explora los personajes disponibles.
-.liberar — Libera un personaje de tu colección.
-.animebuscar — Busca un anime.
-.anime — Consulta información de anime.
-.animeinfo — Muestra información detallada de un anime.
-.personaje — Busca información de un personaje.
-.manga — Consulta información de mangas.
-.waifu — Explora personajes waifu.
-.husbando — Explora personajes husbando.
+🎄❄️══════〔 🛡️ ADMINISTRACIÓN TITAN 〕══════❄️🎄
+
+⚙️ CONTROL DEL BOT .bot on — Activa el bot. .bot off — Desactiva el bot.
+
+📜 REGLAS .reglas — Muestra las reglas del grupo. .reglas agregar texto — Agrega una regla.
+
+🔗 ANTISPAM .antispam on — Activa el antispam. .antispam off — Desactiva el antispam. .antispam estado — Consulta su estado.
+
+⚠️ ADVERTENCIAS .advertir @usuario — Da una advertencia. .advertir @usuario 2 — Da dos advertencias. .advertencias @usuario — Consulta sus advertencias. .delwarn @usuario 1 — Elimina una advertencia. .delwarn @usuario — Elimina todas las advertencias. 3 advertencias — Expulsión automática.
+
+🔒 BLOQUEO TEMPORAL .bloqueo @usuario — Bloquea temporalmente a un usuario. .desbloqueo @usuario — Retira el bloqueo.
+
+🔔 ALERTAS .alerts on — Activa las alertas de administradores. .alerts off — Desactiva las alertas de administradores.
+
+🎄❄️════════════════════════════❄️🎄
 
 🎄❄️══════〔 ⚔️ BATALLAS 〕══════❄️🎄
 .batalla @usuario — Inicia un desafío de batalla del juego.
