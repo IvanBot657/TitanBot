@@ -1,0 +1,26 @@
+{
+  "jugadores": {
+    "57300111@s.whatsapp.net": {
+      "id": "57300111@s.whatsapp.net",
+      "nombre": "Retador",
+      "victorias": 0,
+      "derrotas": 0,
+      "duelos": 0,
+      "racha": 0,
+      "mejorRacha": 0,
+      "xp": 0
+    },
+    "222@s.whatsapp.net": {
+      "id": "222@s.whatsapp.net",
+      "nombre": "Rival",
+      "victorias": 0,
+      "derrotas": 0,
+      "duelos": 0,
+      "racha": 0,
+      "mejorRacha": 0,
+      "xp": 0
+    }
+  },
+  "historial": [],
+  "ranking": {}
+}
