@@ -5,7 +5,7 @@ const { loadCharacters } = require('./gacha-characters');
 const { TTLCache } = require('./native-utils');
 const protection = require('./gacha-protection');
 const group = require('./gacha-group');
-const usuarios = require('./usuario');
+const usuarios = require('../usuario');
 
 const DB_FILE = path.join(__dirname, '../database/gacha.json');
 const cooldowns = new TTLCache({ stdTTL: 45, max: 5000 });
