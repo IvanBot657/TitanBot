@@ -77,13 +77,13 @@ async function gacha(sock, chat, comando, args = [], id, msg) {
     activeDrops.set(chat, { id: String(character.id), expiresAt: Date.now() + 45000 });
     const value = Math.max(0, Number(character.value) || 0);
     const caption =
-      `✨ ¡HA APARECIDO UN PERSONAJE!\\n\\n` +
-      `👤 ${clean(character.name)}\\n` +
-      `🆔 ID: ${clean(character.id, 20)}\\n` +
-      `📺 Serie: ${clean(character.source || 'Desconocida')}\\n` +
-      `💰 Valor: ${money(value)} monedas\\n\\n` +
-      `Para reclamarlo escribe: .claim ${clean(character.id, 20)}\\n` +
-      `⏱️ Tienes 45 segundos.`;
+   `✨ ¡HA APARECIDO UN PERSONAJE!\n\n` +
+   `👤 ${clean(character.name)}\n` +
+   `🆔 ID: ${clean(character.id, 20)}\n` +
+   `📺 Serie: ${clean(character.source || 'Desconocida')}\n` +
+   `💰 Valor: ${money(value)} monedas\n\n` +
+   `Para reclamarlo escribe: .claim ${clean(character.id, 20)}\n` +
+   `⏱️ Tienes 45 segundos.`;
 
     // characters.json guarda las imágenes en character.img (arreglo de URLs).
     const imageUrls = Array.isArray(character.img)
