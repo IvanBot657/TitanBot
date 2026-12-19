@@ -97,9 +97,6 @@ TITANBOT/
 - [Comandos](docs/COMANDOS.md)
 - [Configuración](docs/CONFIGURACION.md)
 
-## 🤝 Colaboración
-
-@edwin
 
 ## 📜 Licencia
 
