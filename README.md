@@ -94,23 +94,18 @@ TITANBOT/
 - Usa variables de entorno para claves privadas.
 - Revisa los permisos y las condiciones de los servicios externos que conectes.
 
-## 🧭 Documentación
-
-Añade aquí las guías reales del proyecto:
-
 - [Instalación](docs/INSTALACION.md)
 - [Comandos](docs/COMANDOS.md)
 - [Configuración](docs/CONFIGURACION.md)
-
-## 🤝 Colaboración
-
-Las contribuciones deben describir claramente el cambio realizado y probarse antes de integrarse.
+- 
 
 ## 📜 Licencia
 
-Define aquí la licencia que realmente utilizará el proyecto.
+Copyright (c) 2026 TITANBOT
 
----
+Todos los derechos reservados.
+
+Queda prohibida la copia, modificación, distribución o publicación de este código sin autorización expresa del propietario.
 
 <div align="center">
 
