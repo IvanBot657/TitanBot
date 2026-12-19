@@ -97,7 +97,6 @@ TITANBOT/
 - [Instalación](docs/INSTALACION.md)
 - [Comandos](docs/COMANDOS.md)
 - [Configuración](docs/CONFIGURACION.md)
-- 
 
 ## 📜 Licencia
 
