@@ -105,10 +105,13 @@ Las contribuciones deben describir claramente el cambio realizado y probarse ant
 
 ## 📜 Licencia
 
-Define aquí la licencia que realmente utilizará el proyecto.
+Copyright (c) 2026 TITANBOT
 
----
+Todos los derechos reservados.
 
+Queda prohibida la copia, modificación,
+distribución o publicación de este código
+sin autorización expresa del propietario.
 <div align="center">
 
 **⚡ TITANBOT — Hecho para crear, automatizar y disfrutar.**
