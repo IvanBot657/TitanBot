@@ -77,9 +77,20 @@ async function inicio(sock, chat, comando, args, id, esGrupo, esAdmin) {
 .𝘊𝘈𝘙𝘎𝘈𝘙
 .𝘙𝘐𝘌𝘚𝘎𝘖
 
-✦══════〔 🏴‍☠️ 𝗢𝗡𝗘 𝗣𝗜𝗘𝗖𝗘 〕══════✦✦ .𝘖𝘕𝘌𝘗𝘐𝘌𝘊𝘌 .𝘖𝘕𝘌𝘗𝘐𝘌 .𝘖𝘕𝘌𝘗𝘐𝘌𝘋𝘌𝘟 .𝘖𝘕𝘌𝘗𝘐𝘌𝘐𝘕𝘍𝘖 .𝘖𝘕𝘌𝘗𝘐𝘌𝘉𝘜𝘚𝘊𝘈𝘙 .𝘖𝘕𝘌𝘗𝘐𝘌𝘛𝘖𝘗
+✦══════〔 🏴‍☠️ 𝗢𝗡𝗘 𝗣𝗜𝗘𝗖𝗘 〕══════✦✦ 
+.𝘖𝘕𝘌𝘗𝘐𝘌𝘊𝘌 
+.𝘖𝘕𝘌𝘗𝘐𝘌
+.𝘖𝘕𝘌𝘗𝘐𝘌𝘋𝘌𝘟 
+.𝘖𝘕𝘌𝘗𝘐𝘌𝘐𝘕𝘍𝘖 
+.𝘖𝘕𝘌𝘗𝘐𝘌𝘉𝘜𝘚𝘊𝘈𝘙 
+.𝘖𝘕𝘌𝘗𝘐𝘌𝘛𝘖𝘗
 
-✦══════〔 ⚡ 𝗣𝗢𝗞É𝗠𝗢𝗡 〕══════✦✦ .𝘗𝘖𝘒𝘌𝘔𝘖𝘕 .𝘔𝘐𝘚𝘗𝘖𝘒𝘌𝘔𝘖𝘕 .𝘗𝘖𝘒𝘌𝘔𝘖𝘕𝘐𝘕𝘍𝘖 .𝘗𝘖𝘒𝘌𝘉𝘜𝘚𝘊𝘈𝘙 .𝘛𝘖𝘗𝘗𝘖𝘒𝘌𝘔𝘖𝘕
+✦══════〔 ⚡ 𝗣𝗢𝗞É𝗠𝗢𝗡 〕══════✦✦ 
+.𝘗𝘖𝘒𝘌𝘔𝘖𝘕
+.𝘔𝘐𝘚𝘗𝘖𝘒𝘌𝘔𝘖𝘕 
+.𝘗𝘖𝘒𝘌𝘔𝘖𝘕𝘐𝘕𝘍𝘖 
+.𝘗𝘖𝘒𝘌𝘉𝘜𝘚𝘊𝘈𝘙 
+.𝘛𝘖𝘗𝘗𝘖𝘒𝘌𝘔𝘖𝘕
 
 ✦══════〔 💰 𝗘𝗖𝗢𝗡𝗢𝗠Í𝗔 〕══════✦✦
 .𝘚𝘈𝘓𝘋𝘖
@@ -182,17 +193,33 @@ async function inicio(sock, chat, comando, args, id, esGrupo, esAdmin) {
 
 ✦══════〔 🛡️ 𝗔𝗗𝗠𝗜𝗡𝗜𝗦𝗧𝗥𝗔𝗖𝗜Ó𝗡 𝗧𝗜𝗧𝗔𝗡 〕══════✦✦
 
-⚙️ CONTROL DEL BOT .𝘉𝘖𝘛 on .𝘉𝘖𝘛 off
+⚙️ CONTROL DEL BOT 
+.𝘉𝘖𝘛 on 
+.𝘉𝘖𝘛 off
 
-📜 REGLAS .𝘙𝘌𝘎𝘓𝘈𝘚 .𝘙𝘌𝘎𝘓𝘈𝘚 agregar texto
+📜 REGLAS 
+.𝘙𝘌𝘎𝘓𝘈𝘚 
+.𝘙𝘌𝘎𝘓𝘈𝘚 agregar texto
 
-🔗 ANTISPAM .𝘈𝘕𝘛𝘐𝘚𝘗𝘈𝘔 on .𝘈𝘕𝘛𝘐𝘚𝘗𝘈𝘔 off .𝘈𝘕𝘛𝘐𝘚𝘗𝘈𝘔 estado
+🔗 ANTISPAM
+.𝘈𝘕𝘛𝘐𝘚𝘗𝘈𝘔 on 
+.𝘈𝘕𝘛𝘐𝘚𝘗𝘈𝘔 off 
+.𝘈𝘕𝘛𝘐𝘚𝘗𝘈𝘔 estado
 
-⚠️ ADVERTENCIAS .𝘈𝘋𝘝𝘌𝘙𝘛𝘐𝘙 @usuario .𝘈𝘋𝘝𝘌𝘙𝘛𝘐𝘙 @usuario 2 .𝘈𝘋𝘝𝘌𝘙𝘛𝘌𝘕𝘊𝘐𝘈𝘚 @usuario .𝘋𝘌𝘓𝘞𝘈𝘙𝘕 @usuario 1 .𝘋𝘌𝘓𝘞𝘈𝘙𝘕 @usuario
+⚠️ ADVERTENCIAS 
+.𝘈𝘋𝘝𝘌𝘙𝘛𝘐𝘙 @usuario 
+.𝘈𝘋𝘝𝘌𝘙𝘛𝘐𝘙 @usuario 2 
+.𝘈𝘋𝘝𝘌𝘙𝘛𝘌𝘕𝘊𝘐𝘈𝘚 @usuario
+.𝘋𝘌𝘓𝘞𝘈𝘙𝘕 @usuario 1 
+.𝘋𝘌𝘓𝘞𝘈𝘙𝘕 @usuario
 
-🔒 BLOQUEO TEMPORAL .𝘉𝘓𝘖𝘘𝘜𝘌𝘖 @usuario .𝘋𝘌𝘚𝘉𝘓𝘖𝘘𝘜𝘌𝘖 @usuario
+🔒 BLOQUEO TEMPORAL
+.𝘉𝘓𝘖𝘘𝘜𝘌𝘖 @usuario 
+.𝘋𝘌𝘚𝘉𝘓𝘖𝘘𝘜𝘌𝘖 @usuario
 
-🔔 ALERTAS .𝘈𝘓𝘌𝘙𝘛𝘚 on .𝘈𝘓𝘌𝘙𝘛𝘚 off
+🔔 ALERTAS 
+.𝘈𝘓𝘌𝘙𝘛𝘚 on
+.𝘈𝘓𝘌𝘙𝘛𝘚 off
 
 ✦════════════════════════════✦✦
 
