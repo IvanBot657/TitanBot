@@ -42,6 +42,7 @@ const titulos = require("./commands/titulos");
 const cartas = require("./commands/cartas");
 const varitas = require("./commands/varitas");
 const gacha = require("./commands/gacha/gacha");
+const nsfw = require("./commands/nsfw/nsfw");
 const pokemon = require("./commands/pokemon");
 const onepiece = require("./commands/onepiece");
 const criatura = require("./commands/criatura");
@@ -2289,6 +2290,42 @@ ${resultadoXP.nivel}
                 ejecutado = true;
               }
             }
+
+             const comandosNSFW = new Set([
+               "phsearch",
+               "sixnine",
+               "culiar",
+               "mamada",
+               "boobjob",
+               "leche",
+               "paja",
+               "follar",
+               "footjob",
+               "coger",
+               "coger2",
+               "grabboobs",
+               "penetrar",
+               "lickpussy",
+               "rule34",
+               "sexo",
+               "nalgada",
+               "suckboobs",
+               "violar",
+               "tijeras",
+            ]);
+
+             if (!ejecutado && comandosNSFW.has(comando)) {
+              const resultadoNSFW = await nsfw(
+                sock,
+                chat,
+                comando,
+                args,
+                id,
+                msg
+             );
+
+              if (resultadoNSFW !== false) ejecutado = true;
+           }
 
             // =========================================
             // 🎵 NOCHE DE LOCURA
