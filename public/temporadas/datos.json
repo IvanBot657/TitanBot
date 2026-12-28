@@ -1,0 +1,21 @@
+{
+  "actualizado": null,
+  "ciclo": 1,
+  "temporadaActual": {"numero":1,"nombre":"El Despertar TITAN","icono":"🌌","mundo":"Mundo del Origen","descripcion":"El comienzo de una nueva era."},
+  "mundos": [
+    {"numero":1,"nombre":"El Despertar TITAN","icono":"🌌","mundo":"Mundo del Origen","descripcion":"El comienzo de una nueva era.","estado":"En curso"},
+    {"numero":2,"nombre":"La Era del Fuego","icono":"🔥","mundo":"Mundo Ígneo","descripcion":"Un mundo dominado por las llamas.","estado":"Próximamente"},
+    {"numero":3,"nombre":"Reino Helado","icono":"❄️","mundo":"Mundo Glacial","descripcion":"Tierras congeladas y antiguos secretos.","estado":"Próximamente"},
+    {"numero":4,"nombre":"Bosque Oscuro","icono":"🌲","mundo":"Mundo Silvestre","descripcion":"Un bosque lleno de misterios.","estado":"Próximamente"},
+    {"numero":5,"nombre":"Imperio del Mar","icono":"🌊","mundo":"Mundo Abisal","descripcion":"Las profundidades esconden tesoros.","estado":"Próximamente"},
+    {"numero":6,"nombre":"Tormenta TITAN","icono":"⚡","mundo":"Mundo de la Tormenta","descripcion":"La energía recorre cada rincón.","estado":"Próximamente"},
+    {"numero":7,"nombre":"Reino Perdido","icono":"🏜️","mundo":"Mundo Olvidado","descripcion":"Ruinas de una civilización antigua.","estado":"Próximamente"},
+    {"numero":8,"nombre":"Eclipse","icono":"🌑","mundo":"Mundo del Eclipse","descripcion":"La luz y la sombra se encuentran.","estado":"Próximamente"},
+    {"numero":9,"nombre":"Dimensión TITAN","icono":"🌠","mundo":"Mundo Dimensional","descripcion":"Una dimensión fuera del tiempo.","estado":"Próximamente"},
+    {"numero":10,"nombre":"Reino de los Dragones","icono":"🐉","mundo":"Mundo Dracónico","descripcion":"Criaturas legendarias protegen el reino.","estado":"Próximamente"},
+    {"numero":11,"nombre":"Imperio Cristal","icono":"💎","mundo":"Mundo Cristalino","descripcion":"Un imperio de energía y cristal.","estado":"Próximamente"},
+    {"numero":12,"nombre":"La Gran Era TITAN","icono":"👑","mundo":"Mundo TITAN","descripcion":"El cierre de un ciclo legendario.","estado":"Próximamente"}
+  ],
+  "ranking":[],"reyTemporada":null,"historial":[],"ascensiones":[],
+  "premios":{"campeon":["Título exclusivo","Monedas de temporada","Objeto especial"],"segundo":["Título de subcampeón","Monedas de temporada"],"tercero":["Título de tercer puesto","Monedas de temporada"]}
+}
